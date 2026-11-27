@@ -59,19 +59,19 @@ The `database.sql` file contains the SQL statements to create the Profile table 
 ## Screenshots
 
 ### Form
-![Form](screenshots/form.png)
+![Form](screenshots/form.jpg)
 
 ### Submitted Profile
-![Submitted Profile](screenshots/result.png)
+![Submitted Profile](screenshots/result.jpg)
 
 ### All Student Profiles
-![All Student Profiles](screenshots/show_all_profile.png)
+![All Student Profiles](screenshots/show_all_profile.jpg)
 
 ### Search by Student ID
-![Search by Student ID](screenshots/search-student.png)
+![Search by Student ID](screenshots/search-student.jpg)
 
 ### Validation on Search by Student ID
-![Validation on Search by Student ID](screenshots/validation.png)
+![Validation on Search by Student ID](screenshots/validation.jpg)
 
 
 ## Author
