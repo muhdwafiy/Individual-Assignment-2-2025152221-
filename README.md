@@ -68,7 +68,7 @@ The `database.sql` file contains the SQL statements to create the Profile table 
 ![All Student Profiles](screenshots/show_all_profile.jpg)
 
 ### Search by Student ID
-![Search by Student ID](screenshots/search-student.jpg)
+![Search by Student ID](screenshots/search_student.jpg)
 
 ### Validation on Search by Student ID
 ![Validation on Search by Student ID](screenshots/validation.jpg)
